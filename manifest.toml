@@ -5,7 +5,7 @@ name = "BookWyrm"
 description.en = "Platform for social reading"
 description.fr = "Plateforme de lecture sociale"
 
-version = "0.10.0~ynh1"
+version = "0.10.1~ynh1"
 
 maintainers = ["oufmilo"]
 
@@ -50,8 +50,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/bookwyrm-social/bookwyrm/archive/refs/tags/v0.10.0.tar.gz"
-        sha256 = "b84f0e3451654b38399a849b4d233f84393e1db509582d96e1c7f624c411045b"
+        url = "https://github.com/bookwyrm-social/bookwyrm/archive/refs/tags/v0.10.1.tar.gz"
+        sha256 = "6d85ddb8c7e1075f7f5ed465d25c748c1eff16e2a82876e1d844c320ad7d5f11"
         autoupdate.strategy = "latest_github_release"
 
         [resources.sources.fonts]
