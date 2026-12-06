@@ -5,7 +5,7 @@ name = "BookWyrm"
 description.en = "Platform for social reading"
 description.fr = "Plateforme de lecture sociale"
 
-version = "0.10.1~ynh1"
+version = "0.10.2~ynh1"
 
 maintainers = ["oufmilo"]
 
@@ -14,7 +14,7 @@ license = "AGPL-3.0-or-later"
 website = "https://joinbookwyrm.com/fr/"
 demo = "https://joinbookwyrm.com/fr/"
 admindoc = "https://docs.joinbookwyrm.com/"
-code = "https://github.com/bookwyrm-social/bookwyrm"
+code = "https://codeberg.org/bookwyrm-social/bookwyrm"
 cpe = "cpe:2.3:a:joinbookwyrm:bookwyrm"
 
 [integration]
@@ -50,9 +50,9 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/bookwyrm-social/bookwyrm/archive/refs/tags/v0.10.1.tar.gz"
-        sha256 = "6d85ddb8c7e1075f7f5ed465d25c748c1eff16e2a82876e1d844c320ad7d5f11"
-        autoupdate.strategy = "latest_github_release"
+        url = "https://codeberg.org/bookwyrm-social/bookwyrm/archive/v0.10.2.tar.gz"
+        sha256 = "58c04076b291fd97c5fda1a941c6bce0809eb274da263a9e2157fe4dd29250a7"
+        autoupdate.strategy = "latest_forgejo_release"
 
         [resources.sources.fonts]
         url = "https://github.com/adobe-fonts/source-han-sans/releases/download/2.005R/02_SourceHanSans-VF.zip"
